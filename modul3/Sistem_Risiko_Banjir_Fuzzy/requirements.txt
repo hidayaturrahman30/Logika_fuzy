@@ -1,0 +1,13 @@
+# requirements.txt
+# Sistem Penelitian Tingkat Risiko Banjir Berbasis Logika Fuzzy
+# Praktikum 11-16 | Mata Kuliah Logika Fuzzy
+
+numpy==1.26.4
+pandas==2.2.3
+scikit-fuzzy==0.5.0
+matplotlib==3.8.5
+streamlit==1.32.0
+python-docx==1.1.0
+python-pptx==1.0.2
+reportlab==4.0.7
+scikit-learn==1.4.2
